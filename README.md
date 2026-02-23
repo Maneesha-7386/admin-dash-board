@@ -58,7 +58,7 @@ src/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Shashank-1K/admin-dash-board.git
+git clone https://github.com/Maneesha-7386/admin-dash-board.git
 
 # Navigate to project folder
 cd admin-dash-board
@@ -93,4 +93,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Made with ❤️ by Shashank
+Made with ❤️ by Maneesha
